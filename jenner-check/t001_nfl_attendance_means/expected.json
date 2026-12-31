@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-31T10:39:03.659447Z",
+  "_captured_run_id": "r_2d73aa05cda34f0ca06efde5fdad2efa",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: 40 observations with duplicate key values were deleted.",
+    "NOTE: The data set WORK.ATTENDANCE_NODUP has 20 observations and 4 variables.",
+    "NOTE: There were 15 observations read from the data set WORK.ATTENDANCE_NODUP_FILTER."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

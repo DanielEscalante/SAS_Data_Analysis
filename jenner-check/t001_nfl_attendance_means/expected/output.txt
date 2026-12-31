@@ -1,0 +1,127 @@
+                                                   The Jenner System             10:38 Thursday, December 31, 2026     1
+
+                                                                                                weekly_
+               Obs    team         team_name    year     total     home      away     week    attendance
+
+                 1    Arizona      Cardinals    2000    542380    271190    271190      1        67797
+                 2    Arizona      Cardinals    2000    542380    271190    271190      2        67797
+                 3    Arizona      Cardinals    2000    542380    271190    271190      3        67797
+                 4    Arizona      Cardinals    2001    635357    317678    317678      1        79419
+                 5    Arizona      Cardinals    2001    635357    317678    317678      2        79419
+                 6    Arizona      Cardinals    2001    635357    317678    317678      3        79419
+                 7    Arizona      Cardinals    2019    622666    311333    311333      1        77833
+                 8    Arizona      Cardinals    2019    622666    311333    311333      2        77833
+                 9    Arizona      Cardinals    2019    622666    311333    311333      3        77833
+                10    Arizona      Cardinals    2020    514189    257094    257094      1        64273
+                11    Arizona      Cardinals    2020    514189    257094    257094      2        64273
+                12    Arizona      Cardinals    2020    514189    257094    257094      3        64273
+                13    Atlanta      Falcons      2000    576981    288490    288490      1        72122
+                14    Atlanta      Falcons      2000    576981    288490    288490      2        72122
+                15    Atlanta      Falcons      2000    576981    288490    288490      3        72122
+                16    Atlanta      Falcons      2001    638314    319157    319157      1        79789
+                17    Atlanta      Falcons      2001    638314    319157    319157      2        79789
+                18    Atlanta      Falcons      2001    638314    319157    319157      3        79789
+                19    Atlanta      Falcons      2019    604270    302135    302135      1        75533
+                20    Atlanta      Falcons      2019    604270    302135    302135      2        75533
+                21    Atlanta      Falcons      2019    604270    302135    302135      3        75533
+                22    Atlanta      Falcons      2020    644028    322014    322014      1        80503
+                23    Atlanta      Falcons      2020    644028    322014    322014      2        80503
+                24    Atlanta      Falcons      2020    644028    322014    322014      3        80503
+                25    Baltimore    Ravens       2000    632266    316133    316133      1        79033
+                26    Baltimore    Ravens       2000    632266    316133    316133      2        79033
+                27    Baltimore    Ravens       2000    632266    316133    316133      3        79033
+                28    Baltimore    Ravens       2001    497177    248588    248588      1        62147
+                29    Baltimore    Ravens       2001    497177    248588    248588      2        62147
+                30    Baltimore    Ravens       2001    497177    248588    248588      3        62147
+                31    Baltimore    Ravens       2019    638754    319377    319377      1        79844
+                32    Baltimore    Ravens       2019    638754    319377    319377      2        79844
+                33    Baltimore    Ravens       2019    638754    319377    319377      3        79844
+                34    Baltimore    Ravens       2020    483451    241725    241725      1        60431
+                35    Baltimore    Ravens       2020    483451    241725    241725      2        60431
+                36    Baltimore    Ravens       2020    483451    241725    241725      3        60431
+                37    Chicago      Bears        2000    699537    349768    349768      1        87442
+                38    Chicago      Bears        2000    699537    349768    349768      2        87442
+                39    Chicago      Bears        2000    699537    349768    349768      3        87442
+                40    Chicago      Bears        2001    603006    301503    301503      1        75375
+                41    Chicago      Bears        2001    603006    301503    301503      2        75375
+                42    Chicago      Bears        2001    603006    301503    301503      3        75375
+                43    Chicago      Bears        2019    547988    273994    273994      1        68498
+                44    Chicago      Bears        2019    547988    273994    273994      2        68498
+                45    Chicago      Bears        2019    547988    273994    273994      3        68498
+                46    Chicago      Bears        2020    624384    312192    312192      1        78048
+                47    Chicago      Bears        2020    624384    312192    312192      2        78048
+                48    Chicago      Bears        2020    624384    312192    312192      3        78048
+                49    Dallas       Cowboys      2000    541428    270714    270714      1        67678
+                50    Dallas       Cowboys      2000    541428    270714    270714      2        67678
+                51    Dallas       Cowboys      2000    541428    270714    270714      3        67678
+                52    Dallas       Cowboys      2001    530264    265132    265132      1        66283
+                53    Dallas       Cowboys      2001    530264    265132    265132      2        66283
+                54    Dallas       Cowboys      2001    530264    265132    265132      3        66283
+                55    Dallas       Cowboys      2019    667996    333998    333998      1        83499
+                56    Dallas       Cowboys      2019    667996    333998    333998      2        83499
+                57    Dallas       Cowboys      2019    667996    333998    333998      3        83499
+                58    Dallas       Cowboys      2020    603276    301638    301638      1        75409
+                59    Dallas       Cowboys      2020    603276    301638    301638      2        75409
+                60    Dallas       Cowboys      2020    603276    301638    301638      3        75409
+
+                                                   The Jenner System             10:38 Thursday, December 31, 2026     2
+
+                                     Obs     team      team_name    year     total
+
+                                       1    Arizona    Cardinals    2000    542380
+                                       2    Arizona    Cardinals    2000    542380
+                                       3    Arizona    Cardinals    2000    542380
+                                       4    Arizona    Cardinals    2001    635357
+                                       5    Arizona    Cardinals    2001    635357
+                                       6    Arizona    Cardinals    2001    635357
+                                       7    Arizona    Cardinals    2019    622666
+                                       8    Arizona    Cardinals    2019    622666
+                                       9    Arizona    Cardinals    2019    622666
+                                      10    Arizona    Cardinals    2020    514189
+
+                                                   The Jenner System             10:38 Thursday, December 31, 2026     3
+
+                                                                                               weekly_
+                Obs     team      team_name    year     total     home      away     week    attendance
+
+                  1    Arizona    Cardinals    2000    542380    271190    271190      1        67797
+                  2    Arizona    Cardinals    2000    542380    271190    271190      2        67797
+                  3    Arizona    Cardinals    2000    542380    271190    271190      3        67797
+                  4    Arizona    Cardinals    2001    635357    317678    317678      1        79419
+                  5    Arizona    Cardinals    2001    635357    317678    317678      2        79419
+                  6    Arizona    Cardinals    2001    635357    317678    317678      3        79419
+                  7    Arizona    Cardinals    2019    622666    311333    311333      1        77833
+                  8    Arizona    Cardinals    2019    622666    311333    311333      2        77833
+                  9    Arizona    Cardinals    2019    622666    311333    311333      3        77833
+                 10    Arizona    Cardinals    2020    514189    257094    257094      1        64273
+                 11    Arizona    Cardinals    2020    514189    257094    257094      2        64273
+                 12    Arizona    Cardinals    2020    514189    257094    257094      3        64273
+                 13    Atlanta    Falcons      2000    576981    288490    288490      1        72122
+                 14    Atlanta    Falcons      2000    576981    288490    288490      2        72122
+                 15    Atlanta    Falcons      2000    576981    288490    288490      3        72122
+                 16    Atlanta    Falcons      2001    638314    319157    319157      1        79789
+                 17    Atlanta    Falcons      2001    638314    319157    319157      2        79789
+                 18    Atlanta    Falcons      2001    638314    319157    319157      3        79789
+                 19    Atlanta    Falcons      2019    604270    302135    302135      1        75533
+                 20    Atlanta    Falcons      2019    604270    302135    302135      2        75533
+
+                                                   The Jenner System             10:38 Thursday, December 31, 2026     4
+
+                                                  The MEANS Procedure
+
+                                              Analysis Variable : total
+
+                                                                    N
+                                  team            team_name       Obs            Mean
+                                  ---------------------------------------------------
+                                  Arizona         Cardinals         3       600134.33
+
+                                  Atlanta         Falcons           3       606521.67
+
+                                  Baltimore       Ravens            3       589399.00
+
+                                  Chicago         Bears             3       616843.67
+
+                                  Dallas          Cowboys           3       579896.00
+                                  ---------------------------------------------------
+

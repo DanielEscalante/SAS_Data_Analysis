@@ -1,0 +1,139 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          /* NFL DATA "https://raw.githubusercontent.com/rfordatascience/tidytuesday/master/data/2020/2020-02-04/attendance.csv"
+4
+5          WE HAVE SOME INITIAL QUESTIONS:
+6
+7          1) 	For each team, what is their average attendance
+8          	considering years between 2000 and 2019?
+9
+10         2) 	Which team has the highest average attendance value?
+11
+12         3) 	What is the average attendance by year
+13         	between 2005 and 2019 for all teams that made the playoffs?
+14         	Does that look different from the mean for those that did not make it
+15         	to the playoffs? */
+16
+17         /* We complete these questions step-by-step to demonstrate each individual process
+18         rather than completing the code as efficiently as possible*/
+19
+20         /* For 1) */
+21
+22         /* IMPORT ATTENDANCE DATA */
+23
+24         /* Replaces FILENAME/PROC HTTP/PROC IMPORT: small inline sample with the same columns as attendance.csv */
+25         data original_attendance;
+26         	infile datalines dsd truncover;
+27         	input team :$12. team_name :$12. year total home away week weekly_attendance;
+28         	datalines;
+89         ;
+90         run;
+
+NOTE: The data set WORK.ORIGINAL_ATTENDANCE has 60 observations and 8 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+91
+92         proc print data=original_attendance(obs=100); /* Check the first 100 observations to see if IMPORT worked.		*/
+93         run;
+
+NOTE: There were 60 observations read from the data set WORK.ORIGINAL_ATTENDANCE.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+94
+95         data attendance;				/* attendance IS THE NEW DATA SET THAT WE CREATE AND SEND DATA TO 		*/
+96         	set original_attendance;	/* original_attendance IS THE NEW DATA SET WE READ DATA FROM	 		*/
+97         	keep 	team  				/* VARIABLE IN THE ORIGINAL DATA SET THAT RETURNS THE CITY OF THE TEAM	*/
+98         			team_name 			/* VARIABLE IN THE ORIGINAL DATA SET THAT RETURNS THE NAME OF THE TEAM	*/
+99         			total 				/* VARIABLE IN THE ORIGINAL DATA SET THAT RETURNS THE TOTAL ATTENDANCE ACROSS 17 WEEKS */
+100        			year 				/* VARIABLE IN THE ORIGINAL DATA SET THAT RETURNS THE SEASON YEAR 		*/
+101        	;
+102        run;
+
+NOTE: There were 60 observations read from the data set WORK.ORIGINAL_ATTENDANCE.
+NOTE: The data set WORK.ATTENDANCE has 60 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+103
+104        /* Take a look at the first 10 observations from the data set 'attendance', to see if everything is OK */
+105        proc print data = attendance(obs=10);
+106        run;
+
+NOTE: There were 10 observations read from the data set WORK.ATTENDANCE.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+107
+108        /* We se that the information 'Arizona Cardinals 2000 893926 ' repeats several times */
+109        /* Let us take a look at the ORIGINAL data set with ALL columns to see if we can figure out why this happens */
+110        proc print data = original_attendance(obs=20);
+111        run;
+
+NOTE: There were 20 observations read from the data set WORK.ORIGINAL_ATTENDANCE.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+112        /* Repetition happens because we have a attendance values by week for each team. 	*/
+113        /* It's not an error in the data set, it's just how it was created.					*/
+114        /* This tells us that we can remove the duplicates in the 'attendance' data set 	*/
+115        /* without worrying about it.														*/
+116
+117
+118        /* REMOVE DUPLICATES IN THE 'attendance' DATA SET */
+119
+120        proc sort 	data = attendance 				/* Input data set to READ data FROM								*/
+121        			nodupkey 						/* PROC SORT option that tells SAS to remove duplicated values 	*/
+122        			out = attendance_nodup;			/* Output data set to SAVE unique (non-duplicated) data TO		*/
+123        	by team team_name year;					/* Sort the data set by these columns 							*/
+124        run;
+NOTE: There were 60 observations read from the data set WORK.ATTENDANCE.
+NOTE: 40 observations with duplicate key values were deleted.
+NOTE: The data set WORK.ATTENDANCE_NODUP has 20 observations and 4 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+125
+126        data attendance_nodup_filter;				/* Input data set to SAVE data TO (NOTICE THAT IN A DATA STEP 		*/
+127        	set attendance_nodup;					/* Output data set to SAVE filtered data TO							*/
+128        	where 2000 <= year <= 2019;				/* within 2000 and 2019	*/
+129        run;
+
+NOTE: There were 15 observations read from the data set WORK.ATTENDANCE_NODUP.
+      WHERE (year>=2000 and year<=2019);
+NOTE: The data set WORK.ATTENDANCE_NODUP_FILTER has 15 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+130
+131        ODS RTF FILE = "average_attendance_output.rtf"; /* <- change u#### to your user, and YOUR_FOLDER to your folder */
+132        	PROC MEANS 	DATA= attendance_nodup_filter 	/* Input data set to READ data FROM											 */
+133        			MEAN							/* PROC MEANS option that tells SAS to return only the average(mean) 		 */
+134        			;								/* END of PROC MEANS options										 		 */
+135        	    VAR total;								/* CALL THE VARIABLE total FROM THE DATA SET THAT GIVES THE TOTAL ATTENDANCE */
+136        	    CLASS team team_name;					/* RETURN RESULTS GROUPED BY team (TEAM CITY) AND team_name (TEAM NAME)		 */
+137          RUN;
+NOTE: There were 15 observations read from the data set WORK.ATTENDANCE_NODUP_FILTER.
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+138        ODS RTF CLOSE;
+NOTE: ODS RTF: wrote report to /tmp/work/r_2d73aa05cda34f0ca06efde5fdad2efa/average_attendance_output.rtf.

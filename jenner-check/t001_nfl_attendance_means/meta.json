@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_nfl_attendance_means",
+  "source_file": "NFL_Data.sas",
+  "source_blob_sha": "89bb5ab9b4a96f9eff81d7d1ca46619fdba91653",
+  "source_commit": "9dd1c46b7e1de18b8eae73c56c436d09c71a2cc4",
+  "notes": "Question 1 of NFL_Data.sas (de-duplicate attendance, filter 2000-2019, PROC MEANS by team); PROC HTTP/IMPORT replaced by a 60-row inline sample with the same columns; ODS RTF path made relative."
+}
